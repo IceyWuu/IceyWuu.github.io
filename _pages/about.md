@@ -110,7 +110,7 @@ Feel free to reach me at 📧 <a href="mailto:iceywufw&#64;outlook.com">iceywufw
 <div class="profile-entry" style="grid-template-columns: minmax(0, 1fr);">
   <div>
     <div class="entry-title">AI Model Engineer Intern · Industry AI Team</div>
-    <div class="entry-detail">Language and vision-language model post-training: multimodal reasoning evaluation, failure attribution, and training-data curation; hybrid rule-based/generative reward design; asynchronous distributed GRPO with PyTorch, verl, Megatron-LM, and vLLM; on-policy distillation.</div>
+    <div class="entry-detail">Worked on large-scale distributed post-training of language and vision-language models, including multi-node asynchronous GRPO and on-policy distillation. Also worked on multimodal reasoning evaluation, failure attribution, data curation, and reward design.</div>
     <div class="entry-meta">2026.06 – Present</div>
   </div>
 </div>
