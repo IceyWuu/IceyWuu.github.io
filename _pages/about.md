@@ -40,6 +40,17 @@ Feel free to reach me at 📧 <a href="mailto:iceywufw&#64;outlook.com">iceywufw
 
 </div>
 
+<span class='anchor' id='chen2026hindsight'></span>
+
+<div class="publication-entry" markdown="1">
+
+<span class="publication-venue">arXiv 2026</span> [**Hindsight-Privileged RLVR: Single-Rollout Token Credit Without Group Sampling**](https://arxiv.org/abs/2610.20497)<br>
+**`Wei Chen`**\*, **`Yubing Wu`**\*, Zhou Xu, Haoyue Zhang, Delu Zeng, Jiahao Wang, Junmei Yang, Tiewen Pan, Jingfeng Liu, Zhiheng Zhou, Bo Li, Min Chen<br>
+\* Equal contribution.<br>
+[Paper](https://arxiv.org/abs/2610.20497) · <a href="#" onclick="return copyBib('chen2026hindsight', event)" style="color: #666; font-size: 0.9em;">[Bib]</a>
+
+</div>
+
 <span class='anchor' id='wu2026redundancy'></span>
 
 <div class="publication-entry" markdown="1">
@@ -57,16 +68,6 @@ Feel free to reach me at 📧 <a href="mailto:iceywufw&#64;outlook.com">iceywufw
 <span class="publication-venue">arXiv 2026</span> [**Stochastic Pruning of the DPO Computation Graph: 1.4× Faster Training and Lower Peak Memory**](https://arxiv.org/abs/2610.29538)<br>
 **`Yubing Wu`**, Wei Chen, Junmei Yang, Delu Zeng, Tiewen Pan<br>
 [Paper](https://arxiv.org/abs/2610.29538) · <a href="#" onclick="return copyBib('wu2026stochastic', event)" style="color: #666; font-size: 0.9em;">[Bib]</a>
-
-</div>
-
-<span class='anchor' id='chen2026hindsight'></span>
-
-<div class="publication-entry" markdown="1">
-
-<span class="publication-venue">arXiv 2026</span> [**Hindsight-Privileged RLVR: Single-Rollout Token Credit Without Group Sampling**](https://arxiv.org/abs/2610.20497)<br>
-Wei Chen, **`Yubing Wu`**, Zhou Xu, Haoyue Zhang, Delu Zeng, Jiahao Wang, Junmei Yang, Tiewen Pan, Jingfeng Liu, Zhiheng Zhou, Bo Li, Min Chen<br>
-[Paper](https://arxiv.org/abs/2610.20497) · <a href="#" onclick="return copyBib('chen2026hindsight', event)" style="color: #666; font-size: 0.9em;">[Bib]</a>
 
 </div>
 
@@ -120,7 +121,7 @@ var bibData = {
   "wu2026towards": "@inproceedings{wu2026towards,\n  title={Towards Disentangled Preference Optimization Dynamics: Suppress the Loser, Preserve the Winner},\n  author={Wei Chen and Yubing Wu and Junmei Yang and Delu Zeng and Qibin Zhao and John Paisley and Min Chen and Zhou Wang},\n  booktitle={International Conference on Machine Learning (ICML)},\n  year={2026},\n  note={Wei Chen and Yubing Wu contributed equally},\n  url={https://arxiv.org/abs/2604.18239}\n}",
   "wu2026redundancy": "@inproceedings{wu2026redundancy,\n  title={Redundancy-Aware Feature Refinement for Lightweight Image Super-Resolution},\n  author={Yubing Wu and Yican Liu and Yuqi Pang and Tiewen Pan and Junmei Yang and Delu Zeng},\n  booktitle={IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},\n  year={2026},\n  url={https://doi.org/10.1109/ICASSP55912.2026.11464928}\n}",
   "wu2026stochastic": "@misc{wu2026stochastic,\n  title={Stochastic Pruning of the DPO Computation Graph: 1.4x Faster Training and Lower Peak Memory},\n  author={Yubing Wu and Wei Chen and Junmei Yang and Delu Zeng and Tiewen Pan},\n  year={2026},\n  eprint={2610.29538},\n  archivePrefix={arXiv},\n  url={https://arxiv.org/abs/2610.29538}\n}",
-  "chen2026hindsight": "@misc{chen2026hindsight,\n  title={Hindsight-Privileged RLVR: Single-Rollout Token Credit Without Group Sampling},\n  author={Wei Chen and Yubing Wu and Zhou Xu and Haoyue Zhang and Delu Zeng and Jiahao Wang and Junmei Yang and Tiewen Pan and Jingfeng Liu and Zhiheng Zhou and Bo Li and Min Chen},\n  year={2026},\n  eprint={2610.20497},\n  archivePrefix={arXiv},\n  url={https://arxiv.org/abs/2610.20497}\n}"
+  "chen2026hindsight": "@misc{chen2026hindsight,\n  title={Hindsight-Privileged RLVR: Single-Rollout Token Credit Without Group Sampling},\n  author={Wei Chen and Yubing Wu and Zhou Xu and Haoyue Zhang and Delu Zeng and Jiahao Wang and Junmei Yang and Tiewen Pan and Jingfeng Liu and Zhiheng Zhou and Bo Li and Min Chen},\n  year={2026},\n  eprint={2610.20497},\n  archivePrefix={arXiv},\n  note={Wei Chen and Yubing Wu contributed equally},\n  url={https://arxiv.org/abs/2610.20497}\n}"
 };
 
 function copyBib(key, event) {
